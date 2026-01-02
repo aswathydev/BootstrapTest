@@ -1,0 +1,143 @@
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+.hero {
+    background-image: url("/src/images/bg1.png");
+    /* path to your image */
+    background-size: 100%;
+    /* background-position: center;
+    min-height: 100vh;
+    position: relative; */
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    min-height: 100vh;
+    color: #fff;
+}
+
+.hero img {
+    display: block;
+    margin: 0 auto;
+
+}
+
+.logo-img {
+    width: 50px;
+    /* adjust as needed */
+    height: auto;
+}
+
+#services .card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+#services i {
+    font-size: 2rem;
+}
+
+.my-projects {
+    background-image: url("/src/images/technology.avif");
+}
+
+.top-image {
+    text-align: center;
+    height: auto;
+    object-fit: contain;
+    padding: 0.5rem;
+    background-color: #f8f9fa;
+
+
+}
+
+#contact {
+    background-image: url("/src/images/contact-img.jpg");
+    /* path to your image */
+    background-size: 100%;
+}
+
+.card-bg {
+    background-color: bisque;
+}
+
+
+
+label {
+    color: #ffffff;
+
+}
+
+.card-body {
+    background-color: #f9eefa;
+
+}
+
+.img-hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img-hover-scale:hover {
+    transform: scale(1.05);
+    /* slightly enlarge */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    /* subtle shadow */
+}
+
+.btn-purple {
+    /* background-color: #6f42c1;  */
+    background: linear-gradient(to bottom, #520474, #e3aaf6);
+    border-color: #6f42c1;
+    color: #fff;
+}
+
+.btn-purple:hover {
+    background: linear-gradient(to bottom, #ddacf0, #480e5c);
+    border-color: #5a34a3;
+    color: #fff;
+}
+
+
+.typewriter {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing 3s steps(40, end) forwards;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+.btn-dark-blue {
+    /* background-color: #6f42c1;  */
+    background: linear-gradient(to bottom, #abbaf2, #052492);
+    border-color: #052492;
+    color: #fff;
+}
+
+.btn-dark-blue:hover {
+    background: linear-gradient(to bottom, #052492, #abbaf2);
+    border-color: #052492;
+    color: #fff;
+}
+
+.card-title {
+    color: rgb(8, 8, 67);
+}
+
+.card-text {
+    color: #736e77;
+}
+
+li {
+    color: #7a7680;
+}

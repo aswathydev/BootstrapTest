@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/src/css/portfolio.css">
+
+</head>
+
+<body>
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <!-- <a class="navbar-brand" href="#">  Aswathy Dev | Full Stack Developer
+            </a> -->
+            <img src="/src/images/logo2.avif" alt="logo-img" class="img-fluid rounded logo-img">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+        <div class="hero-overlay d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- Text Content -->
+                    <div class="col-12 text-center">
+                        <h1 class="display-4 fw-bold">Hello, I'm Aswathy Dev</h1>
+                        <p class="lead typewriter">React Native Developer | iOS Developer</p>
+                        <p>Crafting High-Performance Mobile Experiences</p>
+                        <a href="#projects" class="btn btn-purple btn-lg mt-3">
+                            View My Work
+                        </a>
+                    </div>
+
+                    <!-- Image Content -->
+                    <!-- <div class="col-12 col-md-6 col-lg-6 text-center mt-4 mt-md-0">
+                <img src="/src/images/asd.jpeg"
+                     class="img-fluid"
+                     alt="Hero Image">
+              </div>
+       -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="py-5 profile-image">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Text Column -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2>About Me</h2>
+                    <p>I’m a dedicated technologist who loves solving problems and crafting smooth user
+                        experiences. Over
+                        the years, I’ve worked with modern tools, frameworks, and design approaches to create meaningful
+                        digital products. I believe in clean code, thoughtful design, and constant learning.</p>
+                    <p>
+                        The design adapts smoothly across mobile, tablet, and desktop
+                        devices.
+                    </p>
+                </div>
+
+                <!-- Image Column -->
+                <div class="col-md-6 text-center text-lg-end text-md-end ">
+                    <img src="/src/images/asd.jpeg" alt="About Me" class="img-fluid rounded w-50 img-hover-scale">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section id="services" class="py-5 bg-light my-services">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">My Services</h2>
+                <p class="lead">What I offer to help you build amazing websites</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="mb-3 display-6 text-primary">
+                                <i class="bi bi-code-slash"></i> <!-- Bootstrap Icon -->
+                            </div>
+                            <h5 class="service-title fw-bold">Cross-Platform Mobile App Development</h5>
+                            <p class="card-text">Building high-performance mobile applications for both Android and iOS using React Native from a single codebase.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="mb-3 display-6 text-primary">
+                                <i class="bi bi-palette"></i>
+                            </div>
+                            <h5 class="service-title fw-bold">UI Implementation & App Design</h5>
+                            <p class="card-text">Creating clean, responsive, and user-friendly mobile interfaces that match modern design standards and brand identity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 text-center border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="mb-3 display-6 text-primary">
+                                <i class="bi bi-phone"></i>
+                            </div>
+                            <h5 class="service-title fw-bold">App Performance & API Integration</h5>
+                            <p class="card-text">Optimizing app performance and integrating REST APIs, third-party services, and backend systems smoothly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add more services if needed -->
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="py-5 my-projects">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Projects</h2>
+            <div class="row g-4">
+
+                <!-- Project 1 -->
+                <div class="col-sm-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="/src/images/hommer.png" class="card-img-top top-image" alt="Project 1">
+                        <div class="card-body">
+                            <h5 class="card-title">My Hommer Business</h5>
+                            <p class="card-text">A business management mobile app allowing merchants to track orders,
+                                manage
+                                products, and
+                                view analytics.
+                            </p>
+                            <span style="color:indigo">Key Contributions:</span>
+                            <br>
+                            <ul type="circle">
+                                <li>Developed key screens including order management, subscriptions & payments</li>
+                                <li>Integrated secure API communication</li>
+                                <li>Created optimized UI components matching brand guidelines</li>
+                                <li>Ensured seamless performance across iOS & Android</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-sm-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="/src/images/firstdrive.png" class="card-img-top top-image" alt="Project 2">
+                        <div class="card-body">
+                            <h5 class="card-title">First Driving Center</h5>
+                            <p class="card-text">A mobile application designed to simplify the process of booking
+                                driving lessons
+                                and managing
+                                student progress.</p>
+                            <span style="color:indigo">Key Contributions:</span>
+                            <br>
+                            <ul type="circle">
+                                <li>Built responsive and smooth UI using React Native</li>
+                                <li>Integrated REST APIs for booking, schedules, and user profiles</li>
+                                <li>Improved app performance and load times</li>
+                                <li>Implemented reusable components for consistency</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-sm-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="/src/images/maidubai.png" class="card-img-top top-image" alt="Project 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Mai Dubai</h5>
+                            <p class="card-text">A user-friendly app created for ordering and managing water bottle
+                                deliveries for
+                                Mai Dubai
+                                customers.</p>
+                            <span style="color:indigo">Key Contributions:</span>
+                            <br>
+                            <ul type="circle">
+                                <li>Developed key screens including order management, subscriptions & payments</li>
+                                <li>Integrated secure API communication</li>
+                                <li>Created optimized UI components matching brand guidelines</li>
+                                <li>Ensured seamless performance across iOS & Android</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-light">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Your message" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-dark-blue">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2025 Aswathy Dev | Built with Bootstrap</p>
+    </footer>
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
